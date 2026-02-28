@@ -114,6 +114,3 @@
 Анализ выполнен на основе дашборда в Yandex DataLens:  
 👉 [TED Talks Insights](https://datalens.yandex/tuxltbydbovaf)
 
----
-
-*Дата составления анализа: март 2026 года*
